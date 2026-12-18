@@ -1,0 +1,8 @@
+# Run `pre-commit install` once; the checks then run before every commit. `pre-commit autoupdate` refreshes versions.
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.8.0
+    hooks:
+      - id: ruff
+        args: [--fix]
+      - id: ruff-format

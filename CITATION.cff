@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use DataDecoy, please cite it as below."
+title: "DataDecoy: synthetic copies of tabular data files"
+type: software
+authors:
+  - family-names: "Kozinova"
+    given-names: "Marya T."
+license: MIT
+version: "0.1.0.dev0"
+repository-code: "https://github.com/marykozi/DataDecoy"
+keywords:
+  - synthetic data
+  - data sharing
+  - Excel

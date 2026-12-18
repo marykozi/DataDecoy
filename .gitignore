@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Environments
+.venv/
+venv/
+env/
+.conda/
+
+# Tools and caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Machine-specific
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+credentials*
+
+# Real data, outputs and identifier mappings never belong in this repository.
+# Anchored to the root: tests/data/ holds artificial fixtures and must be tracked.
+/data/
+/outputs/
+/scratch/
+# Private development notes (project state, development log); may be its own private repository
+/notes/
+# Instructions for the AI coding assistant; kept private
+/CLAUDE.md
+*_mapping*.csv
+*_mapping*.json
+*.mapping.*

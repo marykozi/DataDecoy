@@ -1,0 +1,17 @@
+name: datadecoy
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy>=1.26
+  - pandas>=2.1
+  - scipy>=1.11
+  - scikit-learn>=1.3
+  - openpyxl>=3.1
+  - pytest>=7
+  - ruff
+  - mypy
+  - pre-commit
+  - pip
+  - pip:
+      - -e .
